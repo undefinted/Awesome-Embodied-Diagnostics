@@ -1,19 +1,19 @@
 # Candidate Evidence Audit
 
-Audit date: 2026-09-03
+Audit date: 2027-01-02
 
 > These counts describe the current automated candidate inbox, not the complete literature and not clinically validated systems.
 
 ## Reconciled counts
 
-- Raw candidate records: 34
-- Unique candidate works: 33
-- Identifier-verified works: 31
-- Core candidates: 2
-- Adjacent/borderline: 6
-- Excluded after scope screening: 23
-- Unverified identifiers: 2
-- Future-year metadata flags: 4
+- Raw candidate records: 108
+- Unique candidate works: 106
+- Identifier-verified works: 103
+- Core candidates: 5
+- Adjacent/borderline: 18
+- Excluded after scope screening: 80
+- Unverified identifiers: 3
+- Future-year metadata flags: 0
 
 ## Rules
 
